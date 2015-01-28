@@ -9,8 +9,8 @@ To avoid computer and cellphone thefts, never let unauthorized personnel inside 
 *[UNIX tutorial for beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
 
 ## Python
-*[Codecademy: Python](http://www.codecademy.com/tracks/python) - Gentle and interactive introduction to Python basics, step-by-step construction of complex programs from simpler building blocks.
-*[Learn Python the hard way](http://learnpythonthehardway.org/book/)
+* [Codecademy: Python](http://www.codecademy.com/tracks/python) - Gentle and interactive introduction to Python basics, step-by-step construction of complex programs from simpler building blocks.
+* [Learn Python the hard way](http://learnpythonthehardway.org/book/)
 
 ## UNIX and coding help
 One of the best way to get help with UNIX or programming is [Google](http://www.google.com/) or asking on the questions and answers website [Stack Overflow](http://stackoverflow.com/). To get answers faster, make sure you explain your question in great detail: what you have, what you want to accomplish and what you have tried so far.
