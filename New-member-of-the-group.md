@@ -12,7 +12,7 @@ To avoid computer and cellphone thefts, never let unauthorized personnel inside 
 * [Codecademy: Python](http://www.codecademy.com/tracks/python) - Gentle and interactive introduction to Python basics, step-by-step construction of complex programs from simpler building blocks.
 * [Learn Python the hard way](http://learnpythonthehardway.org/book/)
 
-More advanced coding can be learned by using it in your own bioinformatics project or solving coding problems. There are many websites that offer coding problems, such as [Simple Programming Problems](http://adriann.github.io/programming_problems.html), [Rosetta Code](http://rosettacode.or/wiki/Category:Programming_Tasks), [Project Euler](https://projecteuler.net/), and many more.
+More advanced coding can be learned by using it in your own bioinformatics project or solving coding problems. There are many websites that offer coding problems, such as [Simple Programming Problems](http://adriann.github.io/programming_problems.html), [46 Simple Python Exercises](http://www.ling.gu.se/~lager/python_exercises.html) [Rosetta Code](http://rosettacode.or/wiki/Category:Programming_Tasks), and many more.
 
 ## UNIX and coding help
 One of the best way to get help with UNIX or programming is [Google](http://www.google.com/) or asking on the questions and answers website [Stack Overflow](http://stackoverflow.com/). To get answers faster, make sure you explain your question in great detail: what you have, what you want to accomplish and what you have tried so far.
