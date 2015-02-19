@@ -50,7 +50,7 @@ bamfile = pysam.AlignmentFile("path/to/my/bamfile.bam", "rb")
     
 # You can now iterate over the bamfile object as:
     
-for pileup in bamfile.pileup("Chr4", 10000, 10020):
+for pileup in bamfile.pileup("Chr4", 10000, 10020, truncate=True):
   print pileup.n
     
 #This will print out the coverage of the position 10000-10020 in the name "Chr4"
@@ -68,4 +68,27 @@ headers = bamfile.references
 # Or you can get a dictionary including also the length of each name:
     
 header_dict = bamfile.header
+```
 
+### BUT!
+Pysam will not - as bedtools so kindly do - report the bases with zero coverage by default. But we can circumvent this by a few lines extra :)
+
+```python
+
+import pysam
+
+bamfile = pysam.AlignmentFile("path/to/my/bamfile.bam", "rb")
+
+start_pos = 0 
+stop_pos = 101
+
+for pile in bamfile.pileup("Chr4", start_pos , stop_pos, truncate=True):
+    start_pos = start_pos + 1
+    while pile.pos != start_pos:
+        Y.append(0)
+        start_pos = start_pos + 1
+    Y.append(pile.n)
+print Y
+
+# Which will print a list with the coverage for the first 100 bases
+```
