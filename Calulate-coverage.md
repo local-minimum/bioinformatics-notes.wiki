@@ -42,30 +42,30 @@ You first need to install pysam (installed on dna.lundberg.gu.se):
     pip install pysam
 
 Then you can write the following code:
+```python
+import pysam
+  
+#First import the bam file
+bamfile = pysam.AlignmentFile("path/to/my/bamfile.bam", "rb")
+    
+# You can now iterate over the bamfile object as:
+    
+for pileup in bamfile.pileup("Chr4", 10000, 10020):
+  print pileup.n
+    
+#This will print out the coverage of the position 10000-10020 in the name "Chr4"
+#If you want entire Chr4 you simply write:
+  
+for pileup in bamfile.pileup("Chr4"):
+  print pileup.n
+    
+# The position of each base can be called with pileup.pos
 
-    import pysam
+# If you want to iterate over the entire bamfile a good thing could be to get a tuple with all headers:
     
-    #First import the bam file
-    bamfile = pysam.AlignmentFile("path/to/my/bamfile.bam", "rb")
-    
-    # You can now iterate over the bamfile object as:
-    
-    for pileup in bamfile.pileup("Chr4", 10000, 10020)
-        print pileup.n
-    
-    #This will print out the coverage of the position 10000-10020 in the name "Chr4"
-    #If you want entire Chr4 you simply write:
-    
-    for pileup in bamfile.pileup("Chr4")
-        print pileup.n
-    
-    # The position of each base can be called with pileup.pos
+headers = bamfile.references
 
-    # If you want to iterate over the entire bamfile a good thing could be to get a tuple with all headers:
+# Or you can get a dictionary including also the length of each name:
     
-    headers = bamfile.references
+header_dict = bamfile.header
 
-    # Or you can get a dictionary including also the length of each name:
-    
-    header_dict = bamfile.header
-    
