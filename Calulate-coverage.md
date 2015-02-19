@@ -77,6 +77,8 @@ Pysam will not - as bedtools so kindly do - report the bases with zero coverage 
 
 import pysam
 
+Y = []
+
 bamfile = pysam.AlignmentFile("path/to/my/bamfile.bam", "rb")
 
 start_pos = 0 
