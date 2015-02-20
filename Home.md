@@ -6,6 +6,7 @@ Welcome to the bioinformatics-notes wiki!
 * [Martin Zackrisson](https://github.com/local-minimum)
 * [Simon Stenberg](https://github.com/StenbergSimon)
 * [Sylvie Tesson](https://github.com/sylvietesson)
+* [Alvar Almstedt](https://github.com/alvaralmstedt)
 
 
 ### [Information for new members of the group](https://github.com/local-minimum/bioinformatics-notes/wiki/New-member-of-the-group)
