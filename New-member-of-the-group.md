@@ -5,10 +5,10 @@ Never use passwords like "123456" or "password". Use long passwords, preferably 
 
 To avoid computer and cellphone thefts, never let unauthorized personnel inside the bioinformatics room. Always ask who they are, what they are doing and who they want to talk to. Always follow them to the person they want to meet and do not let them wander unsupervised. Learn more about how to prevent [social engineering](http://bit.ly/1eI1Viw).
 
-## UNIX*
+## Learning about UNIX and the command line 
 * [UNIX tutorial for beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
 
-## Python
+## Learning python
 * [Codecademy: Python](http://www.codecademy.com/tracks/python) - Gentle and interactive introduction to Python basics, step-by-step construction of complex programs from simpler building blocks.
 * [Learn Python the hard way](http://learnpythonthehardway.org/book/)
 
