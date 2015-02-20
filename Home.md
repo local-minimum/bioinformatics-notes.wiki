@@ -1,6 +1,6 @@
 Welcome to the bioinformatics-notes wiki!
 
-### The group (incomplete and unordered list of group members)
+### Incomplete and unordered list of group members
 [Mats Töpel](https://github.com/mtop)
 
 [Sandra Karlsten](https://github.com/karlsten)
