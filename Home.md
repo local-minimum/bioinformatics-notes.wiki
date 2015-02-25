@@ -14,5 +14,6 @@ Welcome to the bioinformatics-notes wiki!
 ### Tutorials:
 [Calculate Coverage](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
 
-### Fun
+### Skills
 * [VIM like a pro](http://vim-adventures.com/)
+* [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
