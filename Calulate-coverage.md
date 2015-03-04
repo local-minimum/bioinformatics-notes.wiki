@@ -85,11 +85,11 @@ start_pos = 0
 stop_pos = 101
 
 for pile in bamfile.pileup("Chr4", start_pos , stop_pos, truncate=True):
-    start_pos = start_pos + 1
     while pile.pos != start_pos:
         Y.append(0)
         start_pos = start_pos + 1
     Y.append(pile.n)
+    start_pos = start_pos + 1
 print Y
 
 # Which will print a list with the coverage for the first 100 bases
