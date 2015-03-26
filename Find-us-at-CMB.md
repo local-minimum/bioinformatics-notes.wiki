@@ -1,2 +1,2 @@
-We are have our office spaces in the bioinformatics room, above the café at the [Lundberg Laboratory](http://www.lundberg.gu.se/) that is part of [the Department of Chemistry and Molecular Biology,](http://cmb.gu.se/english/?languageId=100001&disableRedirect=true&returnUrl=http%3A%2F%2Fcmb.gu.se%2F) University of Gothenburg.
+We are have our office spaces in the bioinformatics room, above the café at the [Lundberg Laboratory](http://www.lundberg.gu.se/) that is part of the [Department of Chemistry and Molecular Biology,](http://cmb.gu.se/english/?languageId=100001&disableRedirect=true&returnUrl=http%3A%2F%2Fcmb.gu.se%2F) University of Gothenburg.
 The address is Medicinaregatan 9C, and you can find a map view [here.](http://kartor.eniro.se/m/FaEET)
