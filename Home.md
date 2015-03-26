@@ -8,6 +8,7 @@ Welcome to the bioinformatics-notes wiki!
 * [Sylvie Tesson](https://github.com/sylvietesson)
 * [Alvar Almstedt](https://github.com/alvaralmstedt)
 
+### Find us at CMB
 
 ### [Information for new members of the group](https://github.com/local-minimum/bioinformatics-notes/wiki/New-member-of-the-group)
 
